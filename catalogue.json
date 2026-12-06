@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-12-06",
  "sections": [
   {
    "id": "news",
@@ -11,7 +11,7 @@
      "site": "",
      "items": 29,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "BBC"
     },
     {
@@ -20,7 +20,7 @@
      "site": "",
      "items": 29,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "CNN"
     },
     {
@@ -29,7 +29,7 @@
      "site": "",
      "items": 30,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "CNBC"
     },
     {
@@ -38,7 +38,7 @@
      "site": "",
      "items": 55,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -47,7 +47,7 @@
      "site": "",
      "items": 38,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Google News"
     },
     {
@@ -56,7 +56,7 @@
      "site": "",
      "items": 45,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Guardian"
     },
     {
@@ -64,7 +64,7 @@
      "url": "https://www.aljazeera.com/xml/rss/all.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Al Jazeera"
     },
     {
@@ -72,7 +72,7 @@
      "url": "https://api.axios.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Axios"
     },
     {
@@ -80,7 +80,7 @@
      "url": "https://time.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Time"
     },
     {
@@ -88,7 +88,7 @@
      "url": "https://feeds.npr.org/1001/rss.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "NPR"
     }
    ]
@@ -103,7 +103,7 @@
      "site": "",
      "items": 76,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Economic Times"
     },
     {
@@ -112,7 +112,7 @@
      "site": "",
      "items": 25,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Forbes"
     },
     {
@@ -121,7 +121,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Fortune"
     },
     {
@@ -130,7 +130,7 @@
      "site": "",
      "items": 30,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "CNBC"
     },
     {
@@ -139,7 +139,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Entrepreneur"
     },
     {
@@ -148,7 +148,7 @@
      "site": "",
      "items": 39,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Inc."
     },
     {
@@ -157,7 +157,7 @@
      "site": "",
      "items": 7,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "VentureBeat"
     },
     {
@@ -165,7 +165,7 @@
      "url": "https://qz.com/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Quartz"
     },
     {
@@ -173,7 +173,7 @@
      "url": "https://www.fastcompany.com/latest/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Fast Company"
     },
     {
@@ -181,7 +181,7 @@
      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29"
+     "lastAlive": "2026-12-06"
     }
    ]
   },
@@ -194,7 +194,7 @@
      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "BBC"
     },
     {
@@ -202,7 +202,7 @@
      "url": "https://www.theguardian.com/politics/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Guardian"
     },
     {
@@ -210,7 +210,7 @@
      "url": "https://rss.politico.com/politics-news.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Politico"
     },
     {
@@ -218,7 +218,7 @@
      "url": "https://thehill.com/homenews/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Hill"
     },
     {
@@ -226,7 +226,7 @@
      "url": "https://www.abc.net.au/news/feed/104217372/rss.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ABC News"
     },
     {
@@ -234,7 +234,7 @@
      "url": "https://feeds.npr.org/1014/rss.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "NPR"
     }
    ]
@@ -249,7 +249,7 @@
      "site": "",
      "items": 100,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "9to5Mac"
     },
     {
@@ -258,7 +258,7 @@
      "site": "",
      "items": 48,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "protected": true,
      "name": "Daring Fireball"
     },
@@ -268,7 +268,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "MacRumors"
     },
     {
@@ -277,7 +277,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "IGN"
     },
     {
@@ -286,7 +286,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Polygon"
     },
     {
@@ -295,7 +295,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Ars Technica"
     },
     {
@@ -304,7 +304,7 @@
      "site": "",
      "items": 25,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "CNET"
     },
     {
@@ -313,7 +313,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Engadget"
     },
     {
@@ -322,8 +322,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-07-10",
-     "blocked": true,
+     "lastAlive": "2026-12-06",
      "name": "Gizmodo"
     },
     {
@@ -332,7 +331,7 @@
      "site": "",
      "items": 16,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Lifehacker"
     },
     {
@@ -341,7 +340,7 @@
      "site": "",
      "items": 15,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Mashable"
     },
     {
@@ -350,7 +349,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -359,7 +358,7 @@
      "site": "",
      "items": 16,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Slashdot"
     },
     {
@@ -368,7 +367,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Stratechery"
     },
     {
@@ -377,7 +376,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Next Web"
     },
     {
@@ -386,7 +385,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "protected": true,
      "name": "The Verge"
     },
@@ -396,7 +395,7 @@
      "site": "",
      "items": 43,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Register"
     },
     {
@@ -404,7 +403,7 @@
      "url": "https://www.wired.com/feed/rss",
      "site": "https://www.wired.com",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "WIRED"
     },
     {
@@ -412,7 +411,7 @@
      "url": "https://techcrunch.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "TechCrunch"
     },
     {
@@ -420,7 +419,7 @@
      "url": "https://www.technologyreview.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "MIT Technology Review"
     },
     {
@@ -428,7 +427,7 @@
      "url": "https://www.404media.co/rss/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "404 Media"
     },
     {
@@ -436,7 +435,7 @@
      "url": "https://restofworld.org/feed/latest/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Rest of World"
     }
    ]
@@ -451,7 +450,7 @@
      "site": "",
      "items": 34,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Guardian"
     },
     {
@@ -460,7 +459,7 @@
      "site": "",
      "items": 0,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Vox"
     },
     {
@@ -469,7 +468,7 @@
      "site": "",
      "items": 60,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ScienceDaily"
     },
     {
@@ -478,7 +477,7 @@
      "site": "",
      "items": 27,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -487,7 +486,7 @@
      "site": "",
      "items": 76,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Nature"
     },
     {
@@ -496,7 +495,7 @@
      "site": "",
      "items": 30,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Phys.org"
     },
     {
@@ -505,7 +504,7 @@
      "site": "",
      "items": 18,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Popular Science"
     },
     {
@@ -514,7 +513,7 @@
      "site": "",
      "items": 50,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Scientific American"
     },
     {
@@ -523,7 +522,7 @@
      "site": "",
      "items": 9,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "NASA"
     },
     {
@@ -532,7 +531,7 @@
      "site": "",
      "items": 100,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "New Scientist"
     },
     {
@@ -540,7 +539,7 @@
      "url": "https://api.quantamagazine.org/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Quanta Magazine"
     },
     {
@@ -548,7 +547,7 @@
      "url": "https://feeds.arstechnica.com/arstechnica/science",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Ars Technica"
     },
     {
@@ -556,7 +555,7 @@
      "url": "https://www.livescience.com/feeds/all",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Live Science"
     },
     {
@@ -564,7 +563,7 @@
      "url": "https://www.space.com/feeds/all",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Space.com"
     }
    ]
@@ -579,7 +578,7 @@
      "site": "",
      "items": 52,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "BBC"
     },
     {
@@ -588,7 +587,7 @@
      "site": "",
      "items": 100,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ESPN Cricinfo"
     },
     {
@@ -597,7 +596,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "CNN"
     },
     {
@@ -606,7 +605,7 @@
      "site": "",
      "items": 0,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -615,7 +614,7 @@
      "site": "",
      "items": 53,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Guardian"
     },
     {
@@ -634,7 +633,7 @@
      "site": "",
      "protected": true,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Sportico"
     },
     {
@@ -642,7 +641,7 @@
      "url": "https://www.skysports.com/rss/12040",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Sky Sports"
     },
     {
@@ -650,7 +649,7 @@
      "url": "https://www.sbnation.com/rss/index.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "SB Nation"
     }
    ]
@@ -665,7 +664,7 @@
      "site": "",
      "items": 24,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ArchDaily"
     },
     {
@@ -674,7 +673,7 @@
      "site": "",
      "items": 30,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Architectural Digest"
     },
     {
@@ -693,7 +692,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "/Film"
     },
     {
@@ -702,7 +701,7 @@
      "site": "",
      "items": 12,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Deadline"
     },
     {
@@ -711,7 +710,7 @@
      "site": "",
      "items": 12,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "IndieWire"
     },
     {
@@ -720,7 +719,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Variety"
     },
     {
@@ -729,7 +728,7 @@
      "site": "",
      "items": 15,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Consequence"
     },
     {
@@ -738,7 +737,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Digital Photography School"
     },
     {
@@ -747,7 +746,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "PetaPixel"
     },
     {
@@ -756,7 +755,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "TVLine"
     },
     {
@@ -764,7 +763,7 @@
      "url": "https://pitchfork.com/rss/news/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Pitchfork"
     },
     {
@@ -772,7 +771,7 @@
      "url": "https://www.rollingstone.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Rolling Stone"
     },
     {
@@ -780,14 +779,14 @@
      "url": "https://www.hollywoodreporter.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Hollywood Reporter"
     },
     {
      "title": "Hyperallergic",
      "url": "https://hyperallergic.com/feed/",
      "site": "",
-     "strikes": 1,
+     "strikes": 2,
      "lastAlive": "2026-11-22",
      "name": "Hyperallergic"
     }
@@ -803,7 +802,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "A Year of Reading the World"
     },
     {
@@ -812,7 +811,7 @@
      "site": "",
      "items": 8,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Book Riot"
     },
     {
@@ -821,7 +820,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Kirkus Reviews"
     },
     {
@@ -829,7 +828,7 @@
      "url": "https://lithub.com/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Literary Hub"
     },
     {
@@ -837,7 +836,7 @@
      "url": "https://www.theparisreview.org/blog/feed/",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Paris Review"
     },
     {
@@ -845,7 +844,7 @@
      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -853,7 +852,7 @@
      "url": "https://themillions.com/feed",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Millions"
     },
     {
@@ -861,7 +860,7 @@
      "url": "https://electricliterature.com/feed",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Electric Literature"
     }
    ]
@@ -876,7 +875,7 @@
      "site": "",
      "items": 50,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ELLE · Beauty"
     },
     {
@@ -885,7 +884,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Refinery29"
     },
     {
@@ -894,7 +893,7 @@
      "site": "",
      "items": 18,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Autocar"
     },
     {
@@ -903,7 +902,7 @@
      "site": "",
      "items": 14,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Carscoops"
     },
     {
@@ -912,7 +911,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Jalopnik"
     },
     {
@@ -921,7 +920,7 @@
      "site": "",
      "items": 50,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "ELLE · Fashion"
     },
     {
@@ -930,7 +929,7 @@
      "site": "",
      "items": 9,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Who What Wear"
     },
     {
@@ -939,7 +938,7 @@
      "site": "",
      "items": 56,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times · Fashion"
     },
     {
@@ -948,7 +947,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Food52"
     },
     {
@@ -957,7 +956,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Kitchn"
     },
     {
@@ -966,7 +965,7 @@
      "site": "",
      "items": 22,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times"
     },
     {
@@ -975,7 +974,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Smitten Kitchen"
     },
     {
@@ -984,7 +983,7 @@
      "site": "",
      "items": 0,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Atlas Obscura"
     },
     {
@@ -993,7 +992,7 @@
      "site": "",
      "items": 20,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The New York Times · Travel"
     },
     {
@@ -1002,7 +1001,7 @@
      "site": "",
      "items": 10,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Points Guy"
     },
     {
@@ -1011,7 +1010,7 @@
      "site": "",
      "protected": true,
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Hodinkee"
     },
     {
@@ -1019,7 +1018,7 @@
      "url": "https://www.eater.com/rss/index.xml",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Eater"
     },
     {
@@ -1027,7 +1026,7 @@
      "url": "https://www.bonappetit.com/feed/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Bon Appétit"
     },
     {
@@ -1035,7 +1034,7 @@
      "url": "https://www.gq.com/feed/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "GQ"
     }
    ]
@@ -1051,7 +1050,7 @@
      "items": 20,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Sydney Morning Herald"
     },
     {
@@ -1061,7 +1060,7 @@
      "items": 25,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "protected": true,
      "name": "ABC News"
     },
@@ -1072,7 +1071,7 @@
      "items": 20,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Age"
     },
     {
@@ -1082,7 +1081,7 @@
      "items": 100,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "PerthNow"
     },
     {
@@ -1092,7 +1091,7 @@
      "items": 20,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "The Canberra Times"
     },
     {
@@ -1102,7 +1101,7 @@
      "items": 20,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Brisbane Times"
     },
     {
@@ -1112,7 +1111,7 @@
      "items": 100,
      "country": "AU",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "name": "Independent Australia"
     },
     {
@@ -1131,7 +1130,7 @@
      "url": "https://www.theguardian.com/australia-news/rss",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "country": "AU",
      "name": "The Guardian"
     },
@@ -1140,7 +1139,7 @@
      "url": "https://theconversation.com/au/articles.atom",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "country": "AU",
      "name": "The Conversation"
     },
@@ -1149,7 +1148,7 @@
      "url": "https://www.sbs.com.au/news/feed",
      "site": "",
      "strikes": 0,
-     "lastAlive": "2026-11-29",
+     "lastAlive": "2026-12-06",
      "country": "AU",
      "name": "SBS News"
     }
